@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.3.0",
   "download_url": "https://drive.google.com/drive/folders/1jFfYB7UYPJRjC_rz7imcOj3HR26xq81y?usp=sharing",
-  "notes": "Undo for Organizer runs, 3DSky account sign-in, archive passwords, duplicates across libraries, faster organizing.",
-  "notes_ar": "زرار رجوع لعمليات الترتيب، الدخول بحساب 3DSky، باسوردات الأرشيفات، اكتشاف المكرر بين المكتبات، ترتيب أسرع.",
+  "notes": "New: Tarteeb 3D window inside 3ds Max - search your library, place a model or replace the selected ones.\nSearch by image, Recently used, large picture on double-click, and safer undo and duplicates.",
+  "notes_ar": "جديد: شباك Tarteeb 3D جوه 3ds Max، تدوّر في مكتبتك وتحط موديل أو تبدّل الموديلات المحددة.\nالبحث بالصورة، المستخدم مؤخرًا، صورة كبيرة بالضغط مرتين، وتحسينات في الرجوع والمكرر.",
   "feedback_url": "https://forms.gle/cH7akk3pLwYX7ZMa8"
 }
